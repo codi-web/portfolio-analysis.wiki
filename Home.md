@@ -115,7 +115,7 @@ Sigue estos pasos para configurar y ejecutar la aplicación localmente:
         *   **Tasa Libre de Riesgo Anual (%):** Establece la tasa usada para Sharpe y Sortino.
         *   **Fecha de Inicio / Fecha de Fin:** Define el período histórico para descargar los datos. La fecha de fin debe ser posterior a la de inicio.
     *   **Visualizaciones:** Selecciona el gráfico que deseas ver en el área principal de resultados.
-4.  **Ejecutar Análisis:** Haz clic en el botón `🚀 Ejecutar Análisis del Portafolio`. La aplicación comenzará a:
+4.  **Ejecutar Análisis:** Haz clic en el botón `💼 Ejecutar Análisis del Portafolio`. La aplicación comenzará a:
     *   Descargar datos (puede tardar unos segundos/minutos dependiendo del número de activos y el período).
     *   Realizar cálculos (retornos, matrices, Monte Carlo, etc.).
     *   Generar los resultados.
