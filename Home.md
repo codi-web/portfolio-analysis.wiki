@@ -11,7 +11,7 @@ Bienvenido a la Wiki del Optimizador y Analizador de Portafolios. Esta aplicaci�
 
 Esta aplicación permite a los usuarios analizar el rendimiento histórico de activos financieros, construir y optimizar portafolios basados en diferentes métricas de riesgo y rendimiento, y visualizar los resultados de manera intuitiva. Utiliza datos obtenidos de Yahoo Finance y aplica teorías modernas de portafolio.
 
-![Banner](assets/Banner_Portfolio.png) 
+![Banner](https://github.com/codi-web/portfolio-analysis/blob/main/assets/Banner_Portfolio.png) 
 
 ---
 
